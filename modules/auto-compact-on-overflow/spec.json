@@ -1,0 +1,15 @@
+{
+  "id": "auto-compact-on-overflow",
+  "target": "index-*.js",
+  "description": "Automatically compact current session after context-overflow send errors.",
+  "anchors": [
+    {
+      "name": "helper-anchor",
+      "match": "function Zaa(e){if(!e||typeof e!=`object`)return`附件`;"
+    },
+    {
+      "name": "send-handler-anchor",
+      "match": "async function mh(e,t,n){"
+    }
+  ]
+}

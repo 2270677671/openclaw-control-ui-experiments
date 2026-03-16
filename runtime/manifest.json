@@ -1,0 +1,14 @@
+{
+  "name": "control-ui-experiments-runtime",
+  "version": "0.1.0",
+  "phase": "phase-2-runtime-loader-skeleton",
+  "entry": "runtime/loader.js",
+  "apis": [
+    "window.__OPENCLAW_EXPERIMENTS__.register",
+    "window.__OPENCLAW_EXPERIMENTS__.enable",
+    "window.__OPENCLAW_EXPERIMENTS__.disable",
+    "window.__OPENCLAW_EXPERIMENTS__.list",
+    "window.__OPENCLAW_EXPERIMENTS__.status",
+    "window.__OPENCLAW_EXPERIMENTS__.boot"
+  ]
+}

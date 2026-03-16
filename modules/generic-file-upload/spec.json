@@ -1,0 +1,10 @@
+{
+  "id": "generic-file-upload",
+  "target": ["index-*.js", "index-*.css"],
+  "description": "Enable generic file upload, file cards, and inline text attachment fallback in control UI chat.",
+  "anchors": [
+    { "name": "js-upload-helpers", "match": "Ua=`image/*`;function Wa(e){return typeof e==`string`&&e.startsWith(`image/") },
+    { "name": "js-send-handler", "match": "async function mh(e,t,n){" },
+    { "name": "css-file-card", "match": ".chat-attachments-preview" }
+  ]
+}

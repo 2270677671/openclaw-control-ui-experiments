@@ -1,0 +1,19 @@
+{
+  "id": "session-sidebar-fixes",
+  "target": "session-sidebar-experimental.js",
+  "description": "Patch experimental session sidebar behaviors in control UI.",
+  "anchors": [
+    {
+      "name": "switchSession",
+      "match": "async function switchSession(app, sessionKey) {"
+    },
+    {
+      "name": "createNewSession",
+      "match": "async function createNewSession(app) {"
+    },
+    {
+      "name": "ensureSidebarPolling",
+      "match": "function ensureSidebarPolling(app) {"
+    }
+  ]
+}

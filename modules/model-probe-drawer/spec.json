@@ -1,0 +1,12 @@
+{
+  "id": "model-probe-drawer",
+  "target": "session-sidebar-experimental.js",
+  "description": "Patch experimental session sidebar with integrated model connectivity probe drawer.",
+  "anchors": [
+    { "name": "model-panel-const", "match": "const MODEL_PANEL_ID = 'oc-model-probe-panel';" },
+    { "name": "model-panel-styles", "match": "#${MODEL_PANEL_ID}" },
+    { "name": "ensure-model-panel", "match": "function ensureModelPanel() {" },
+    { "name": "model-panel-functions", "match": "function escHtml(v) {" },
+    { "name": "render-host-footer", "match": "<div class=\"list\"></div>" }
+  ]
+}

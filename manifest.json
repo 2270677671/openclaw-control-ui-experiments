@@ -1,0 +1,45 @@
+{
+  "name": "openclaw-control-ui-experiments",
+  "version": "0.1.0",
+  "target": "openclaw-control-ui",
+  "phase": "phase-1-repeatable-package",
+  "description": "Repeatable experimental patch package for OpenClaw Control UI",
+  "compatibleTargets": {
+    "assetRoots": [
+      "/opt/homebrew/lib/node_modules/openclaw/dist/control-ui/assets",
+      "/usr/local/lib/node_modules/openclaw/dist/control-ui/assets",
+      "$OPENCLAW_ASSET_ROOT"
+    ]
+  },
+  "features": [
+    {
+      "id": "session-sidebar-fixes",
+      "title": "Session sidebar fixes",
+      "status": "implemented-in-live-dist",
+      "entry": "modules/session-sidebar-fixes/README.md"
+    },
+    {
+      "id": "model-probe-drawer",
+      "title": "Model probe drawer",
+      "status": "implemented-in-live-dist",
+      "entry": "modules/model-probe-drawer/README.md"
+    },
+    {
+      "id": "generic-file-upload",
+      "title": "Generic file upload + inline text fallback",
+      "status": "implemented-in-live-dist",
+      "entry": "modules/generic-file-upload/README.md"
+    },
+    {
+      "id": "auto-compact-on-overflow",
+      "title": "Auto compact on context overflow",
+      "status": "implemented-in-live-dist",
+      "entry": "modules/auto-compact-on-overflow/README.md"
+    }
+  ],
+  "stateFiles": {
+    "status": "state/status.json",
+    "backups": "state/backups.json",
+    "applied": "state/applied.json"
+  }
+}
